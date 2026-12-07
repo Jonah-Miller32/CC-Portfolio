@@ -1,6 +1,7 @@
 /* Southeast States research — content drawn only from Jonah Miller's eight state memos (Fall 2026). */
 window.STATES = {
   KY: {
+    photo: {"src": "assets/img/ky.jpg", "cap": "Surface mine land in Pike County, eastern Kentucky.", "by": "iLoveMountains.org · CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Mountaintop_removal_mine_in_Pike_County,_Kentucky.jpg"},
     name: "Kentucky",
     pdf: "assets/memos/kentucky-memo.pdf",
     tagline: "Coal country, where the law slows retirements, so the clean projects go onto old mine land.",
@@ -34,6 +35,7 @@ window.STATES = {
   },
 
   AL: {
+    photo: {"src": "assets/img/al.jpg", "cap": "The Tennessee River at Decatur, home of Ascend’s cogeneration plant.", "by": "AlabamaGuy2007 · Public domain", "url": "https://commons.wikimedia.org/wiki/File:Decatur_Alabama_-_Tennessee_River_view.jpg"},
     name: "Alabama",
     pdf: "assets/memos/alabama-memo.pdf",
     tagline: "One utility controls nearly everything, so corporate demand and efficiency do the pushing.",
@@ -67,6 +69,7 @@ window.STATES = {
   },
 
   OK: {
+    photo: {"src": "assets/img/oklahoma-wind.jpg", "cap": "Wind turbines over Oklahoma farmland.", "by": "USDA · CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Wind_turbines,_Oklahoma,_August_13,_2009.jpg"},
     name: "Oklahoma",
     pdf: "assets/memos/oklahoma-memo.pdf",
     tagline: "No climate policy at all, yet the second-largest wind producer in the country.",
@@ -100,6 +103,7 @@ window.STATES = {
   },
 
   LA: {
+    photo: {"src": "assets/img/la.jpg", "cap": "Bald cypress at Lake Martin, Louisiana.", "by": "Pierre5018 · CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Lake_Martin_LA_USA_cypress_1.JPG"},
     name: "Louisiana",
     pdf: "assets/memos/louisiana-memo.pdf",
     tagline: "A net-zero plan without the force of law, and an industrial coast that moves on its own.",
@@ -139,6 +143,7 @@ window.STATES = {
   },
 
   AR: {
+    photo: {"src": "assets/img/ar.jpg", "cap": "A rice field in Clay County, Arkansas.", "by": "Brandonrush · CC0", "url": "https://commons.wikimedia.org/wiki/File:Rice_field_in_Clay_County,_Arkansas.jpg"},
     name: "Arkansas",
     pdf: "assets/memos/arkansas-memo.pdf",
     tagline: "A de facto wind ban and cuts to net metering, and still more than two gigawatts of solar.",
@@ -178,6 +183,7 @@ window.STATES = {
   },
 
   MS: {
+    photo: {"src": "assets/img/ms.jpg", "cap": "Longleaf pine savanna on the Mississippi Gulf Coast.", "by": "Bill Lea · Public domain", "url": "https://commons.wikimedia.org/wiki/File:Longleaf_pine_savannah_msscnwr.jpg"},
     name: "Mississippi",
     pdf: "assets/memos/mississippi-memo.pdf",
     tagline: "More hands-off than hostile, with a forest sink doing a lot of quiet work.",
@@ -223,6 +229,7 @@ window.STATES = {
   },
 
   TX: {
+    photo: {"src": "assets/img/tx.jpg", "cap": "East Blackland Solar Project, Travis County, Texas.", "by": "Larry D. Moore · CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:East_Blackland_Solar_Project_Travis_County_Texas_2025.jpg"},
     name: "Texas",
     pdf: "assets/memos/texas-memo.pdf",
     tagline: "Private action enabled by market design rather than driven by climate policy.",
@@ -268,6 +275,7 @@ window.STATES = {
   },
 
   TN: {
+    photo: {"src": "assets/img/tn.jpg", "cap": "Tennessee Valley countryside near a TVA dam site, 1940s.", "by": "Alfred T. Palmer · Public domain", "url": "https://commons.wikimedia.org/wiki/File:The_countryside_near_the_Tennessee_Valley_Authority_dam_site_1a35257v.jpg"},
     name: "Tennessee",
     pdf: "assets/memos/tennessee-memo.pdf",
     tagline: "One federal utility makes the big calls, so private projects work with TVA or around it.",

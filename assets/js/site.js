@@ -82,6 +82,7 @@
       }).join('');
       panel.innerHTML =
         '<article class="memo" aria-live="polite">' +
+        (s.photo ? '<figure class="memo-photo"><img src="' + s.photo.src + '" alt="' + esc(s.photo.cap) + '"><figcaption><span>' + esc(s.photo.cap) + '</span><a href="' + s.photo.url + '" target="_blank" rel="noopener">' + esc(s.photo.by) + '</a></figcaption></figure>' : '') +
         '<div class="memo-head"><span class="label">State memo &middot; ' + ab + '</span><button class="back" type="button">&larr; All states</button></div>' +
         '<h3>' + esc(s.name) + '</h3><p class="tagline">' + esc(s.tagline) + '</p>' +
         '<div class="facts">' + facts + '</div>' +
